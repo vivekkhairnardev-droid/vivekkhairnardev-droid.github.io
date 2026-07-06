@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy | LudoGo</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
+  
+  <style>
+    :root {
+      --bg-dark: #070f1e;
+      --bg-card: rgba(13, 25, 48, 0.7);
+      --bg-gradient: linear-gradient(135deg, #070f1e 0%, #0d1930 100%);
+      --accent: #3b82f6;
+      --accent-gradient: linear-gradient(90deg, #3b82f6 0%, #06b6d4 100%);
+      --text-main: #ffffff;
+      --text-muted: #94a3b8;
+      --border-color: rgba(255, 255, 255, 0.08);
+      --card-radius: 16px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: var(--bg-gradient);
+      color: var(--text-main);
+      font-family: 'Inter', sans-serif;
+      line-height: 1.6;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    /* Container */
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Header / Hero */
+    header {
+      padding: 80px 0 40px;
+      text-align: center;
+      position: relative;
+    }
+
+    header::before {
+      content: '';
+      position: absolute;
+      top: -10%;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 400px;
+      height: 400px;
+      background: radial-gradient(circle, rgba(59, 130, 246, 0.15) 0%, transparent 70%);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .logo {
+      font-family: 'Outfit', sans-serif;
+      font-size: 2.5rem;
+      font-weight: 800;
+      background: var(--accent-gradient);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 8px;
+      letter-spacing: -0.5px;
+      display: inline-block;
+      position: relative;
+      z-index: 1;
+    }
+
+    .subtitle {
+      color: var(--text-muted);
+      font-size: 1.1rem;
+      font-weight: 500;
+      margin-bottom: 24px;
+      z-index: 1;
+      position: relative;
+    }
+
+    .last-updated {
+      font-size: 0.85rem;
+      background: rgba(255, 255, 255, 0.04);
+      padding: 6px 16px;
+      border-radius: 99px;
+      border: 1px solid var(--border-color);
+      display: inline-block;
+      color: var(--accent);
+      font-weight: 500;
+      z-index: 1;
+      position: relative;
+    }
+
+    /* Layout Block */
+    .layout {
+      display: grid;
+      grid-template-columns: 280px 1fr;
+      gap: 40px;
+      padding-bottom: 100px;
+      margin-top: 40px;
+    }
+
+    /* Sidebar Navigation */
+    .sidebar {
+      position: sticky;
+      top: 40px;
+      height: fit-content;
+    }
+
+    .toc {
+      background: var(--bg-card);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid var(--border-color);
+      border-radius: var(--card-radius);
+      padding: 24px;
+    }
+
+    .toc-title {
+      font-family: 'Outfit', sans-serif;
+      font-size: 1.1rem;
+      font-weight: 700;
+      margin-bottom: 16px;
+      color: var(--text-main);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .toc-list {
+      list-style: none;
+    }
+
+    .toc-item {
+      margin-bottom: 12px;
+    }
+
+    .toc-link {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.25s ease;
+      display: block;
+    }
+
+    .toc-link:hover {
+      color: var(--accent);
+      transform: translateX(4px);
+    }
+
+    /* Content Cards */
+    .content {
+      background: var(--bg-card);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid var(--border-color);
+      border-radius: var(--card-radius);
+      padding: 48px;
+    }
+
+    section {
+      margin-bottom: 48px;
+      scroll-margin-top: 40px;
+    }
+
+    section:last-child {
+      margin-bottom: 0;
+    }
+
+    h2 {
+      font-family: 'Outfit', sans-serif;
+      font-size: 1.6rem;
+      font-weight: 700;
+      color: var(--text-main);
+      margin-bottom: 16px;
+      border-bottom: 1px solid var(--border-color);
+      padding-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    h2::before {
+      content: '';
+      display: inline-block;
+      width: 4px;
+      height: 24px;
+      background: var(--accent-gradient);
+      border-radius: 4px;
+    }
+
+    p {
+      color: var(--text-muted);
+      margin-bottom: 18px;
+      font-size: 1rem;
+    }
+
+    ul {
+      list-style: none;
+      margin-bottom: 20px;
+      padding-left: 8px;
+    }
+
+    li {
+      color: var(--text-muted);
+      position: relative;
+      padding-left: 20px;
+      margin-bottom: 10px;
+      font-size: 0.95rem;
+    }
+
+    li::before {
+      content: '✦';
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+      font-size: 0.8rem;
+    }
+
+    .highlight-card {
+      background: rgba(59, 130, 246, 0.05);
+      border: 1px dashed rgba(59, 130, 246, 0.2);
+      border-radius: 12px;
+      padding: 20px;
+      margin-top: 20px;
+    }
+
+    .highlight-card p {
+      margin-bottom: 0;
+      font-size: 0.95rem;
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border-color);
+      padding: 40px 0;
+      text-align: center;
+      background: rgba(7, 15, 30, 0.9);
+      color: var(--text-muted);
+      font-size: 0.85rem;
+    }
+
+    footer p {
+      margin-bottom: 8px;
+      font-size: 0.85rem;
+    }
+
+    /* Responsive */
+    @media (max-width: 868px) {
+      .layout {
+        grid-template-columns: 1fr;
+      }
+      .sidebar {
+        display: none; /* Hide TOC on mobile */
+      }
+      .content {
+        padding: 32px 24px;
+      }
+      header {
+        padding: 60px 0 30px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero Header -->
+  <header>
+    <div class="container">
+      <div class="logo">LudoGo</div>
+      <div class="subtitle">Mobile Application Privacy Policy</div>
+      <div class="last-updated">Last Updated: July 2026</div>
+    </div>
+  </header>
+
+  <!-- Main Block -->
+  <div class="container">
+    <div class="layout">
+      
+      <!-- Sidebar TOC -->
+      <aside class="sidebar">
+        <div class="toc">
+          <div class="toc-title">Sections</div>
+          <ul class="toc-list">
+            <li class="toc-item"><a href="#intro" class="toc-link">1. Introduction</a></li>
+            <li class="toc-item"><a href="#data-collection" class="toc-link">2. Data We Collect</a></li>
+            <li class="toc-item"><a href="#data-usage" class="toc-link">3. How We Use Data</a></li>
+            <li class="toc-item"><a href="#third-parties" class="toc-link">4. Third-Party Services</a></li>
+            <li class="toc-item"><a href="#security" class="toc-link">5. Data Retention & Safety</a></li>
+            <li class="toc-item"><a href="#contact" class="toc-link">6. Your Rights & Contact</a></li>
+          </ul>
+        </div>
+      </aside>
+
+      <!-- Content -->
+      <main class="content">
+        
+        <!-- Section 1 -->
+        <section id="intro">
+          <h2>Introduction</h2>
+          <p>Welcome to LudoGo. We value your privacy and are committed to protecting any data related to your mobile gaming experience. This Privacy Policy details the types of information we collect, how it is processed, and your rights concerning your data.</p>
+          <p>By downloading, installing, or playing LudoGo, you agree to the practices outlined in this policy. If you do not agree with this policy, please do not use our application.</p>
+        </section>
+
+        <!-- Section 2 -->
+        <section id="data-collection">
+          <h2>Information We Collect</h2>
+          <p>LudoGo is designed to require minimal data. We collect two types of information:</p>
+          
+          <h3>A. Device Information</h3>
+          <ul>
+            <li>Operating System version (Android/iOS) and model type.</li>
+            <li>Locale and language settings (to serve appropriate in-game configurations).</li>
+            <li>System diagnostics (like crash reports or UI responsiveness issues).</li>
+          </ul>
+
+          <h3>B. Advertising Identifiers</h3>
+          <ul>
+            <li>Google Advertising ID / Apple IDFA. These are temporary, resettable identifiers provided by your mobile operating system used strictly for ad delivery and validation.</li>
+          </ul>
+
+          <div class="highlight-card">
+            <p><strong>Note:</strong> We do <strong>not</strong> collect personal identifier details such as your name, phone number, email address, physical address, or location data.</p>
+          </div>
+        </section>
+
+        <!-- Section 3 -->
+        <section id="data-usage">
+          <h2>How We Use Your Information</h2>
+          <p>We use the limited information we collect for the following operational tasks:</p>
+          <ul>
+            <li><strong>Optimizing Game Performance:</strong> Analyzing crash reports to resolve audio delay issues, ensure tactile vibration feedback sync, and optimize hardware-level performance.</li>
+            <li><strong>Serving Live Advertisements:</strong> Displaying non-personalized or contextual banners and interstitial advertising units inside the game app via AdMob.</li>
+            <li><strong>Local Progress Saving:</strong> Storing local game states, customization presets, statistics, and unlocked achievements directly on your device storage (using secure React Native AsyncStorage).</li>
+          </ul>
+        </section>
+
+        <!-- Section 4 -->
+        <section id="third-parties">
+          <h2>Third-Party Services</h2>
+          <p>We partner with third-party service providers to help manage and optimize game monetization and operations. These services collect and process data in accordance with their respective privacy policies:</p>
+          
+          <ul>
+            <li><strong>Google AdMob:</strong> Used to display in-app ads. AdMob collects device metadata and advertising IDs. For more details on how Google processes your data, review the <a href="https://policies.google.com/privacy" target="_blank" style="color: var(--accent); text-decoration: none;">Google Privacy & Terms page</a>.</li>
+            <li><strong>Expo Diagnostics (EAS):</strong> Helps gather system build diagnostic errors during testing and distribution cycles.</li>
+          </ul>
+        </section>
+
+        <!-- Section 5 -->
+        <section id="security">
+          <h2>Data Retention & Security</h2>
+          <p>Since we do not host a central user account server, your gameplay information (customizations, roll statistics, local levels, and achievements) is stored exclusively on your physical mobile device. Clearing the app storage or uninstalling the game permanently deletes this data.</p>
+          <p>Advertising identifiers are managed securely by the third-party Google AdMob SDK using industry-standard encryption, and you can reset these identifiers at any time in your mobile device's system settings.</p>
+        </section>
+
+        <!-- Section 6 -->
+        <section id="contact">
+          <h2>Your Rights & Contact Information</h2>
+          <p>Under regulations like GDPR (Europe) and CCPA (California), you have the right to request, restrict, or reset your advertising IDs. You can opt-out of personalized advertisements by disabling personalized ads in your mobile device's settings menu.</p>
+          <p>For any questions, concerns, or requests regarding this Privacy Policy, please contact us at:</p>
+          <ul>
+            <li><strong>Support Email:</strong> support@ludogo.games</li>
+            <li><strong>Developer Profile:</strong> github.com/vivek_97651</li>
+          </ul>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 LudoGo. All rights reserved.</p>
+      <p>This privacy policy is hosted publicly for app store validation.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
